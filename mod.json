@@ -1,0 +1,20 @@
+{
+	"namespace": "SAR",
+	"displayName": "Server Helper",
+	"version": "0.4",
+	"synchronyVersion": "4.1.1",
+	"description": "Take over and manage your server when you idle or spectating. And add utility commands for clients.\n\nLimitation: Only supports managing the application to host player who runs server, if there're multiple rooms and multiple host players in one server, it is not possible to apply to everyone.\n~~icon stolen from dev's mod~~",
+	"author": "JagYayu☣",
+	"dependencies": {},
+	"api": {"scriptPath":"SAR"},
+	"icon": "gfx/Icon.png",
+	"banner": "gfx/Banner.png",
+	"tags": [],
+	"name": "SAR_io_5122935",
+	"changelog": "",
+	"homepageURL": "https://mod.io/g/crypt/m/sar",
+	"modioID": "5122935",
+	"modioUserID": 13661250,
+	"pendingVersion": "0.4",
+	"visibility": 0
+}
